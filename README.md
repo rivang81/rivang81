@@ -34,7 +34,7 @@ Antes dos cargos atuais, passei por empresas de setores bem diferentes, o que me
 - **Inglês:** avançado
 - **Espanhol:** básico a intermediário
 
-## Projeto em destaque
+## Projetos
 
 ### `controle-combustivel`
 
@@ -45,6 +45,14 @@ Um Progressive Web App (PWA) offline-first, em JavaScript, feito para rodar na c
 - Compara etanol e gasolina para indicar qual compensa mais
 
 É o tipo de projeto que resume bem meu perfil: pegar um problema prático, medir com dados e automatizar a decisão.
+
+### Anfitrião Painel
+
+Integração de CRM e ferramentas de marketing, com comunicação diária para a diretoria da Anfitrião Prime.
+
+### Requisitor
+
+Projeto com vários módulos financeiros de controle de faturamento para a Performa Web.
 
 ## Contato
 
